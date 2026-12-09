@@ -244,7 +244,11 @@ async fn extract_info(
                                             outcome_index: outcome_index as i32,
                                             receipt_id: receipt_id.clone(),
                                             index_in_receipt: index_in_receipt as i32,
-                                            signer_public_key: signer_public_key.to_string(),
+                                            // `None` for receipts in an external contract call chain
+                                            signer_public_key: signer_public_key
+                                                .as_ref()
+                                                .map(|k| k.to_string())
+                                                .unwrap_or_default(),
                                             signer_id: signer_id.to_string(),
                                             predecessor_id: predecessor_id.clone(),
                                             account_id: account_id.clone(),
