@@ -987,7 +987,7 @@ dependencies = [
 
 [[package]]
 name = "example-indexer"
-version = "0.39.1"
+version = "0.39.2"
 dependencies = [
  "actix",
  "actix-diesel",
@@ -1015,9 +1015,9 @@ dependencies = [
 
 [[package]]
 name = "fastnear-neardata-fetcher"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "abc8d67de4bcee1458192ac25c64ff0241d74d530652e07d45a7dd009e6b02c4"
+checksum = "2ecd148de79752298698fb8bfd1db6248fb558809bc8c66ee3fe0b12472378d1"
 dependencies = [
  "fastnear-primitives",
  "flate2",
@@ -1032,9 +1032,9 @@ dependencies = [
 
 [[package]]
 name = "fastnear-primitives"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3dc580cbfa8cad638c03ee448ac2c6674d6c7cab1e9a5ac0a7653fe6417e3713"
+checksum = "346f0840dfc5d602c954122775d2d9b7734c23c9924e8ec9e4e8abc6b38d7f16"
 dependencies = [
  "borsh",
  "near-indexer-primitives",
@@ -1953,9 +1953,9 @@ dependencies = [
 
 [[package]]
 name = "near-config-utils"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "671857aec8902690da978581756842980342af73d75f509072931187d308ba15"
+checksum = "50f9eefab9cccbc7e2a580e693d2ca24957c6127096282dbece84451d03f845d"
 dependencies = [
  "anyhow",
  "json_comments",
@@ -1965,9 +1965,9 @@ dependencies = [
 
 [[package]]
 name = "near-crypto"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "35342eb5b1eba65fdb51beac2be23b88d5e051edcb40cc8918f2fdde1cb6df0e"
+checksum = "b510a63966d327866353477a025f173464e21b98799d2b1686195b2c32728bcd"
 dependencies = [
  "aws-lc-rs",
  "blake2",
@@ -1992,9 +1992,9 @@ dependencies = [
 
 [[package]]
 name = "near-fmt"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ff804b57590c7ec7a6753cb756dabee7444ae62d26299e386cd4b7f2c6996be1"
+checksum = "935d4aef5993dda03d3b784f62a4e73d2173ec26d628b7be99d96340c4e8eb67"
 dependencies = [
  "near-primitives-core",
 ]
@@ -2011,9 +2011,9 @@ dependencies = [
 
 [[package]]
 name = "near-indexer-primitives"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1f621bed38327033fac5082bf1ed9269371c27525d7f9c0484ab0679decc3b52"
+checksum = "36a7f9e8998302001ab977d5e34d07b1fafcbee8c8e4de028ecbbe729a90ead8"
 dependencies = [
  "near-primitives",
  "serde",
@@ -2021,9 +2021,9 @@ dependencies = [
 
 [[package]]
 name = "near-parameters"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "287d0e3b48112d84c311710d007c89396758f5c39b244f704f0bc77dc4bf9b62"
+checksum = "96c23666439109f1c948cf56a30a3152c367c182f39a11247a7b852fc6a6efe8"
 dependencies = [
  "borsh",
  "enum-map",
@@ -2040,9 +2040,9 @@ dependencies = [
 
 [[package]]
 name = "near-primitives"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "864ef8cc4af1bc10878f3a08968f14858170058d040dffcdee29bcbb233fb5ea"
+checksum = "4f3377f382b8b7494b7a0f3de112ec10f1d04cdd46af636e894569f78da883e6"
 dependencies = [
  "arbitrary",
  "base64 0.21.7",
@@ -2080,9 +2080,9 @@ dependencies = [
 
 [[package]]
 name = "near-primitives-core"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1e32f0e10d8c040c18886c3691281ee95bdbe3d44c913407eb8ec427587b5023"
+checksum = "cc5b403204c17f48ed7f84d865d4002b71e5c5e009010a9402bbb79174279c42"
 dependencies = [
  "arbitrary",
  "base64 0.21.7",
@@ -2103,15 +2103,15 @@ dependencies = [
 
 [[package]]
 name = "near-schema-checker-core"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "55abb4be0044365488aa42f58395d5d622c2e377dd9ef4ce5bb37582a7970ae2"
+checksum = "c425339918c2213ae76fd45e1d80ed7c195729bb9cd185be733c3727cd113af6"
 
 [[package]]
 name = "near-schema-checker-lib"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e1b593cfcd648132dce11a805c48e157e7ff44aa27ca190f6608708978b0736b"
+checksum = "e0493ad7cf9209ec8ffeb768a9ced2a3eeb2bb6973555e649839f7cff1da1e51"
 dependencies = [
  "near-schema-checker-core",
  "near-schema-checker-macro",
@@ -2119,21 +2119,21 @@ dependencies = [
 
 [[package]]
 name = "near-schema-checker-macro"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d79acece19c5811bb26ddb34b76406156a89140eccaf63b3c2750ca8e6d757c1"
+checksum = "80a4b6ee534b3b6f136b3b6a043b146af82dc8975f2505d2cacec4d30e02d48b"
 
 [[package]]
 name = "near-stdx"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "61d57aced68971d4b9e531e696b9553d2d2a53ddc313458f987a640a5e99f134"
+checksum = "65e4e668aa65d19c63f2c12b32ff71653fed514f9526ce517fafffbb66ca87ea"
 
 [[package]]
 name = "near-time"
-version = "0.39.1"
+version = "0.39.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba6f4b9e35bda1c9c00a5605f3037e9b432133968e2fde703e83ced2a7f8c1bc"
+checksum = "51ee04b1ff60e3bd476acc773dfe9036b70a87ed47c226fcaf3f5a69c82403d7"
 dependencies = [
  "parking_lot",
  "serde",
